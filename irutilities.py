@@ -257,7 +257,7 @@ def movWave(sessionPath, x, y, ir, samplerate, start=None, end=None, downSamplin
         ax.set_title("Sample: "+ str(i)+ ", Time: "+ "{:.3f}".format(currentTime), fontsize = 14)
         return cax,
         
-    anim = animation.FuncAnimation(fig=fig, func=animate, interval=15, frames=end-start-1, blit=True)
+    anim = animation.FuncAnimation(fig=fig, func=animate, interval=15, frames=int(end-start-1), blit=True)
     #anim = animation.FuncAnimation(fig, animate, interval=200, frames=end-start-1, blit=True)
 
     plt.show()
