@@ -7,7 +7,9 @@ MeshRIR is a dataset of acoustic room impulse responses (RIRs) at finely meshed 
 
 # Download 
 The dataset is available in the following link:
-- [https://zenodo.org/doi/10.5281/zenodo.5002817](https://zenodo.org/doi/10.5281/zenodo.5002817)
+- [https://doi.org/10.5281/zenodo.25231266](https://doi.org/10.5281/zenodo.25231266)
+
+<a href="https://doi.org/10.5281/zenodo.25231266" target="_parent"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25231266.svg" alt="Zenodo"></a>
 
 Extract the data files in the folder "src". For processing the IR data, see "ir_view.html" (converted from .ipynb) for Python or "ir_view.m" for Matlab. Example codes for sound field analysis and synthesis are included in the folder "example". Latest codes are available here: 
 - [https://github.com/sh01k/MeshRIR](https://github.com/sh01k/MeshRIR)

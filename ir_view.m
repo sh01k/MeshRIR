@@ -59,7 +59,7 @@ y = [min(posMicY), max(posMicY)];
 %z_range = [-0.2, 0.2];
 
 figure;
-imagesc(x, y, squeeze(irXY_lp(srcIdx, :, :, tIdx+100)));
+imagesc(x, y, squeeze(irXY_lp(srcIdx, :, :, tIdx+100)).');
 axis tight;
 axis equal;
 %caxis(z_range);

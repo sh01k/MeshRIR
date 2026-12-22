@@ -75,6 +75,8 @@ def sph_harm(m, n, phi, theta):
     m, n: degrees and orders
     phi, theta: azimuth and zenith angles
     """
+    if hasattr(special, 'sph_harm_y'):
+        return special.sph_harm_y(n, m, theta, phi)
     return special.sph_harm(m, n, phi, theta)
 
 
